@@ -1,0 +1,571 @@
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+.container {
+    max-width: 1700px;
+}
+
+nav {
+    width: 500px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 20px;
+    position: relative;
+    margin-bottom: 40px;
+}
+
+.nav__img {
+    margin: 0 auto;
+}
+
+.div__nav {
+    width: 1300px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    position: absolute;
+    gap: 20px;
+    left: 20px;
+    top: 25px;
+}
+
+.div__nav a {
+    text-decoration: none;
+    color: #000000;
+}
+
+.div__header h1 {
+    position: absolute;
+    top: 257px;
+    left: 400px;
+    font-family: Roboto;
+    font-weight: 700;
+    font-style: Bold;
+    font-size: 27px;
+    leading-trim: NONE;
+    line-height: 38.4px;
+    letter-spacing: 0.2px;
+    text-align: center;
+    color: #FFFFFF;
+}
+
+.div__header button {
+    position: absolute;
+    top: 365px;
+    left: 668px;
+    font-family: Cardo;
+    font-weight: 700;
+    font-style: Bold;
+    font-size: 20px;
+    leading-trim: NONE;
+    line-height: 20px;
+    letter-spacing: 0%;
+    text-align: center;
+    background-color: #00000000;
+    border: 1px solid white;
+    color: #fff;
+    padding: 10px 40px;
+
+}
+
+.div__header {
+    position: relative;
+    height: 700px;
+    opacity: 1;
+    background-image: url(../img/IMAGE.png);
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+
+
+.div__header2 h5 {
+    font-family: Roboto;
+    font-weight: 400;
+    font-style: Regular;
+    font-size: 13px;
+    leading-trim: NONE;
+    line-height: 23.8px;
+    letter-spacing: 0.2px;
+
+}
+
+.div__header2 h6 {
+    font-family: Roboto;
+    font-weight: 400;
+    font-style: Regular;
+    font-size: 12px;
+    leading-trim: NONE;
+    line-height: 23.8px;
+    letter-spacing: 0.2px;
+
+}
+
+.div__box {
+    width: 170px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+}
+
+.div__header2 {
+    padding: 42px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+.s1 {
+    display: flex;
+    align-items: center;
+    gap: 0px;
+    margin-left: 40px;
+}
+
+.ota {
+    margin-top: 115px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 30px;
+}
+
+.ota1 {
+    margin-top: 115px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 30px;
+    flex-direction: row-reverse;
+}
+
+.bola1 {
+    position: relative;
+}
+
+.bola2 img {
+    width: 960px;
+}
+
+.bola1 .cloe {
+    font-family: Roboto;
+    font-weight: 700;
+    font-style: Bold;
+    font-size: 33px;
+    line-height: 56px;
+    letter-spacing: 0%;
+    text-align: right;
+    margin-bottom: 5px;
+}
+
+.bola1 .pelican {
+    font-family: Roboto;
+    font-weight: 700;
+    font-style: Bold;
+    font-size: 33px;
+    line-height: 56px;
+    letter-spacing: 0%;
+    text-align: start;
+    margin-bottom: 5px;
+}
+
+.bola1 .p1 {
+    font-family: Cardo;
+    font-weight: 400;
+    font-style: Italic;
+    font-size: 18px;
+    line-height: 37.14px;
+    letter-spacing: 0%;
+    text-align: end;
+    margin-bottom: 23px;
+}
+
+.bola1 .p3 {
+    font-family: Cardo;
+    font-weight: 400;
+    font-style: Italic;
+    font-size: 18px;
+    line-height: 37.14px;
+    letter-spacing: 0%;
+    text-align: start;
+    margin-bottom: 23px;
+}
+
+.bola1 .b12 {
+    width: 84;
+    height: 20;
+    opacity: 1;
+    top: 120.64px;
+    left: 300.02px;
+    text-align: end;
+    margin-bottom: 17px;
+}
+
+.bola1 .b13 {
+    width: 84;
+    height: 20;
+    opacity: 1;
+    top: 120.64px;
+    left: 300.02px;
+    text-align: start;
+    margin-bottom: 17px;
+}
+
+.bola1 .p2 {
+    font-family: Cardo;
+    font-weight: 400;
+    font-style: Regular;
+    font-size: 18px;
+    line-height: 30.6px;
+    letter-spacing: 0%;
+    text-align: right;
+    margin-bottom: 67px;
+}
+
+.bola1 .p2 span {
+    font-family: Cardo;
+    font-weight: 400;
+    font-style: Italic;
+    font-size: 18px;
+    line-height: 30.6px;
+    letter-spacing: 0%;
+    text-align: right;
+
+}
+
+.bola1 .p4 span {
+    font-family: Cardo;
+    font-weight: 400;
+    font-style: Italic;
+    font-size: 18px;
+    line-height: 30.6px;
+    letter-spacing: 0%;
+    text-align: start;
+
+}
+
+.bola1 button {
+    position: absolute;
+    width: 85;
+    height: 22;
+    opacity: 1;
+    top: 315.13px;
+    left: 445.02px;
+
+}
+
+.btn1 {
+    position: absolute;
+    width: 85;
+    height: 22;
+    opacity: 1;
+    top: 315.13px;
+    left: 100px;
+
+}
+
+.div__s1 h1 {
+    margin-top: 41px;
+    font-family: Cardo;
+    font-weight: 700;
+    font-style: Bold;
+    font-size: 30px;
+    leading-trim: NONE;
+    line-height: 39px;
+    letter-spacing: 0%;
+    text-align: center;
+
+}
+
+.div__s1 h4 {
+    margin-top: 21px;
+    font-family: Cardo;
+    font-weight: 400;
+    font-style: Regular;
+    font-size: 18px;
+    leading-trim: NONE;
+    line-height: 33.43px;
+    letter-spacing: 0%;
+    text-align: center;
+
+}
+
+.div_bola_s1 {
+    width: 1120;
+    height: 550;
+    opacity: 1;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    margin-top: 40px;
+    margin-bottom: 20px;
+}
+
+
+.div__s1_img {
+    position: absolute;
+    left: 620px;
+}
+
+.div__s1 {
+    position: relative;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+footer {
+    margin-top: 100px;
+    background-color: #F6F6F6;
+    padding-top: 50px;
+    padding-bottom: 200px;
+}
+
+footer .f1 p {
+    font-family: Cardo;
+    font-weight: 400;
+    font-style: Italic;
+    font-size: 20px;
+    line-height: 30px;
+    letter-spacing: 0%;
+    text-align: center;
+    margin-top: 300px;
+}
+
+footer .f1 .h3 {
+    font-family: Cardo;
+    font-weight: 400;
+    font-style: Regular;
+    font-size: 15px;
+    line-height: 21px;
+    letter-spacing: 0%;
+    text-align: center;
+}
+
+footer .f1 img {
+    margin-left: -60px;
+}
+
+footer .f2 .dad .box1 {
+    width: 360px;
+    height: 370px;
+    background-color: #FFFFFF;
+}
+
+footer .f2 .dad {
+    display: flex;
+}
+
+footer .f2 .dad .box2 {
+    width: 360px;
+    height: 370px;
+}
+
+footer .f2 {
+    margin-top: 300px;
+}
+
+footer .f3 p {
+    font-weight: 400;
+    font-style: Regular;
+    font-size: 20px;
+    line-height: 26px;
+    letter-spacing: 0.3px;
+    text-align: center;
+}
+
+footer .s3 {
+    margin-top: 1000px;
+    background-color: #FFFFFF;
+}
+
+footer .f4 {
+    padding-top: 100px;
+    margin-left: 300px;
+}
+
+footer .f4 .dad {
+    display: flex;
+    gap: 120px;
+}
+
+footer .f4 .dad .son1 h1 {
+    font-family: Cardo;
+    font-weight: 400;
+    font-style: Regular;
+    font-size: 21px;
+    line-height: 21px;
+    letter-spacing: 0%;
+    text-align: center;
+    text-transform: uppercase;
+    color: black;
+}
+
+footer .f4 .dad .son1 p {
+    font-family: Cardo;
+    font-weight: 400;
+    font-style: Regular;
+    font-size: 15px;
+    line-height: 20px;
+    letter-spacing: 0%;
+    text-align: center;
+}
+
+footer .s4 .dad .son2 p {
+    font-family: Cardo;
+    font-weight: 400;
+    font-style: Regular;
+    font-size: 15px;
+    leading-trim: NONE;
+    line-height: 27.86px;
+    letter-spacing: 0%;
+    text-align: center;
+    color: black;
+}
+
+footer .f4 .dad .son2 #dvvv {
+    width: 237px;
+    height: 25px;
+    angle: 0 deg;
+    opacity: 1;
+    top: -10px;
+    border-width: 1px;
+    background-color: #FFFFFF;
+}
+
+footer .f4 .dad .son2 #dvvv2 {
+    gap: 50px;
+    margin-left: 50px;
+}
+
+footer .f4 .dad2 {
+    display: flex;
+    align-items: center;
+    margin-top: 100px;
+    gap: 100px;
+    margin-left: 10px;
+    margin-bottom: -150px;
+}
+
+footer .f4 .dad2 h1 {
+    font-family: Cardo;
+    font-weight: 400px;
+    font-style: Regular;
+    font-size: 1px;
+    leading-trim: NONE;
+    line-height: 22.29px;
+    letter-spacing: 0%;
+    text-align: center;
+}
+
+footer .f4 .dad2 p {
+    font-family: Cardo;
+    font-weight: 400;
+    font-style: Regular;
+    font-size: 11px;
+    leading-trim: NONE;
+    line-height: 22.29px;
+    letter-spacing: 0%;
+    text-align: center;
+}
